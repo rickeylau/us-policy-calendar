@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-02T07:14:19+00:00",
+  "calendar_url": "https://raw.githubusercontent.com/rickeylau/us-policy-calendar/main/us-policy.ics",
+  "sha256": "b2f7b2d4a53f063913ef315504f2a514b8e042f9c6e478c21cd88fa88e0f445a",
+  "event_count": 23,
+  "unique_uid_count": 23,
+  "events_today_or_later": 3,
+  "first_event_date": "2026-10-28",
+  "last_event_date": "2027-02-09",
+  "status": "ok",
+  "warnings": []
+}
