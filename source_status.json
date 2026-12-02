@@ -4,8 +4,7 @@
     "state": "ok"
   },
   "schedule": {
-    "cached_events": 15,
-    "message": "The read operation timed out",
-    "state": "error"
+    "events": 15,
+    "state": "ok"
   }
 }
