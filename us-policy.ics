@@ -256,6 +256,17 @@ URL:https://rollcall.com/factbase/trump/calendar/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:schedule-ae60d51c7d4ad068e754c0a4c129684c@us-policy-calendar
+DTSTAMP:20261203T012105Z
+DTSTART:20261203T191500Z
+DTEND:20261203T192000Z
+SUMMARY:White House - The President delivers Remarks
+DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
+ y be added after the event. Market relevance is keyword-filtered.
+URL:https://rollcall.com/factbase/trump/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:polysilicon-232-effective@us-policy-calendar
 DTSTAMP:20261115T000000Z
 DTSTART:20261204T050100Z
