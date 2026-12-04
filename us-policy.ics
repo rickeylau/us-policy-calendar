@@ -282,6 +282,18 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-impor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:schedule-0160fa0a9c224cef1adf8c948e49a5a2@us-policy-calendar
+DTSTAMP:20261204T024112Z
+DTSTART:20261205T000000Z
+DTEND:20261205T000500Z
+SUMMARY:White House - The President delivers Remarks to the Reagan National
+  Defense Forum [4:00 PM Local]
+DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
+ y be added after the event. Market relevance is keyword-filtered.
+URL:https://rollcall.com/factbase/trump/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:china-shipbuilding-301-deadline@us-policy-calendar
 DTSTAMP:20261115T000000Z
 DTSTART:20270110T045900Z

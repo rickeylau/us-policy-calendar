@@ -44,6 +44,14 @@
   "schedule": [
     {
       "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
+      "id": "schedule-0160fa0a9c224cef1adf8c948e49a5a2",
+      "stamp": "20261204T024112Z",
+      "start": "2026-12-05T00:00:00+00:00",
+      "title": "White House - The President delivers Remarks to the Reagan National Defense Forum [4:00 PM Local]",
+      "url": "https://rollcall.com/factbase/trump/calendar/"
+    },
+    {
+      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
       "id": "schedule-177a52fd157ef93a5fcd60c61640d98a",
       "stamp": "20261119T085112Z",
       "start": "2026-11-19T00:22:00+00:00",
