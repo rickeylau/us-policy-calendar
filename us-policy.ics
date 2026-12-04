@@ -267,6 +267,19 @@ URL:https://rollcall.com/factbase/trump/calendar/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fr-publication-2026-24600@us-policy-calendar
+DTSTAMP:20261204T071109Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Policy Published - Technical Corrections to the Harmonized Tariff S
+ chedule of the United States
+DESCRIPTION:Federal Register publication date\, not the time of the origina
+ l announcement or legal effective date.
+URL:https://www.federalregister.gov/documents/2026/12/04/2026-24600/technic
+ al-corrections-to-the-harmonized-tariff-schedule-of-the-united-states
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:polysilicon-232-effective@us-policy-calendar
 DTSTAMP:20261115T000000Z
 DTSTART:20261204T050100Z
