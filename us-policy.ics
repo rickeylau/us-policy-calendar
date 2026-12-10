@@ -308,9 +308,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:schedule-df1cd8ab4e520b656ac33d105e0c9750@us-policy-calendar
-DTSTAMP:20261210T031114Z
-DTSTART:20261209T150000Z
-DTEND:20261209T150500Z
+DTSTAMP:20261210T054112Z
+DTSTART:20261210T150000Z
+DTEND:20261210T150500Z
 SUMMARY:White House - The President delivers Remarks
 DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
  y be added after the event. Market relevance is keyword-filtered.
