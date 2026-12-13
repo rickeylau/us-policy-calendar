@@ -7,20 +7,6 @@ X-WR-TIMEZONE:America/New_York
 X-WR-CALDESC:Public schedule and policy dates. Not real-time alerts. Verify
   all legal deadlines.
 BEGIN:VEVENT
-UID:fr-publication-2026-22049@us-policy-calendar
-DTSTAMP:20261115T112045Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Policy Published - Adjusting Imports of Wind Turbines and Their Par
- ts and Components Into the United States
-DESCRIPTION:Federal Register publication date\, not the time of the origina
- l announcement or legal effective date.
-URL:https://www.federalregister.gov/documents/2026/10/28/2026-22049/adjusti
- ng-imports-of-wind-turbines-and-their-parts-and-components-into-the-united
- -states
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fr-publication-2026-22292@us-policy-calendar
 DTSTAMP:20261115T112045Z
 DTSTART;VALUE=DATE:20261030
