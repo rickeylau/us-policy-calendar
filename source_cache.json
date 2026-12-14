@@ -84,10 +84,26 @@
     },
     {
       "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
+      "id": "schedule-55c7da1015bbd0d18149d6d69ae0b85d",
+      "stamp": "20261214T055104Z",
+      "start": "2026-12-15T14:00:00+00:00",
+      "title": "White House - The President participates in a Multilateral Signing Ceremony",
+      "url": "https://rollcall.com/factbase/trump/calendar/"
+    },
+    {
+      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
       "id": "schedule-74cdd6707519fe305a2d16d7960b19aa",
       "stamp": "20261115T111320Z",
       "start": "2026-11-14T01:30:00+00:00",
       "title": "White House - Markwayne Mullin and Sean Duffy conduct a press briefing on the FAA ground stop",
+      "url": "https://rollcall.com/factbase/trump/calendar/"
+    },
+    {
+      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
+      "id": "schedule-7e0fb35072a796a6fbf72b6768451709",
+      "stamp": "20261214T055104Z",
+      "start": "2026-12-15T20:00:00+00:00",
+      "title": "White House - The President participates in a Bilateral Signing Ceremony with the General Secretary of the Socialist Republic of Vietnam",
       "url": "https://rollcall.com/factbase/trump/calendar/"
     },
     {
@@ -168,6 +184,14 @@
       "stamp": "20261210T054112Z",
       "start": "2026-12-10T15:00:00+00:00",
       "title": "White House - The President delivers Remarks",
+      "url": "https://rollcall.com/factbase/trump/calendar/"
+    },
+    {
+      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
+      "id": "schedule-edba6c91305d6799d25ebe3976a12fab",
+      "stamp": "20261214T055104Z",
+      "start": "2026-12-15T21:00:00+00:00",
+      "title": "White House - The President hosts a Press Conference",
       "url": "https://rollcall.com/factbase/trump/calendar/"
     },
     {
