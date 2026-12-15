@@ -7,22 +7,6 @@ X-WR-TIMEZONE:America/New_York
 X-WR-CALDESC:Public schedule and policy dates. Not real-time alerts. Verify
   all legal deadlines.
 BEGIN:VEVENT
-UID:fr-publication-2026-22292@us-policy-calendar
-DTSTAMP:20261115T112045Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:Policy Published - Further Modifying the Scope of Products of Canad
- a Subject to the Additional Duties Imposed To Offset Canadian Discriminati
- on Against the Commerce of the United States With Respect to Motor Vehicle
- s
-DESCRIPTION:Federal Register publication date\, not the time of the origina
- l announcement or legal effective date.
-URL:https://www.federalregister.gov/documents/2026/10/30/2026-22292/further
- -modifying-the-scope-of-products-of-canada-subject-to-the-additional-dutie
- s-imposed-to-offset
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fr-publication-2026-22385@us-policy-calendar
 DTSTAMP:20261115T112045Z
 DTSTART;VALUE=DATE:20261102
