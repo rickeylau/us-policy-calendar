@@ -323,6 +323,21 @@ URL:https://rollcall.com/factbase/trump/calendar/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fr-publication-2026-25558@us-policy-calendar
+DTSTAMP:20261216T092116Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Policy Published - Notice of Determination in the Section 301 Inves
+ tigation of Acts\, Policies\, and Practices of Mexico Relating to Structur
+ al Excess Capacity and Production in Manufacturing Sectors
+DESCRIPTION:Federal Register publication date\, not the time of the origina
+ l announcement or legal effective date.
+URL:https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-
+ of-determination-in-the-section-301-investigation-of-acts-policies-and-pra
+ ctices-of-mexico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:china-shipbuilding-301-deadline@us-policy-calendar
 DTSTAMP:20261115T000000Z
 DTSTART:20270110T045900Z
