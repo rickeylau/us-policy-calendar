@@ -338,6 +338,18 @@ URL:https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:schedule-d384147c34761dddcf2e996a649293b8@us-policy-calendar
+DTSTAMP:20261217T202105Z
+DTSTART:20261217T193500Z
+DTEND:20261217T194000Z
+SUMMARY:White House - The President calls into the America Business Forum 2
+ 026 conference for a live interview with Maria Bartiromo
+DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
+ y be added after the event. Market relevance is keyword-filtered.
+URL:https://rollcall.com/factbase/trump/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:china-shipbuilding-301-deadline@us-policy-calendar
 DTSTAMP:20261115T000000Z
 DTSTART:20270110T045900Z
