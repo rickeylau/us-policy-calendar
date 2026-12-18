@@ -2,14 +2,6 @@
   "federal_register": [
     {
       "description": "Federal Register publication date, not the time of the original announcement or legal effective date.",
-      "id": "fr-publication-2026-22385",
-      "stamp": "20261115T112045Z",
-      "start": "2026-11-02",
-      "title": "Policy Published - Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States",
-      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united"
-    },
-    {
-      "description": "Federal Register publication date, not the time of the original announcement or legal effective date.",
       "id": "fr-publication-2026-22867",
       "stamp": "20261115T112045Z",
       "start": "2026-11-10",
@@ -120,14 +112,6 @@
       "stamp": "20261115T111320Z",
       "start": "2026-11-08T13:00:00+00:00",
       "title": "White House - The President conducts a phone interview with Jim Sciutto of CNN [Note: Time is approximate]",
-      "url": "https://rollcall.com/factbase/trump/calendar/"
-    },
-    {
-      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
-      "id": "schedule-8b3d15f6af72c3dfe45dfe74ea887cde",
-      "stamp": "20261115T111320Z",
-      "start": "2026-11-02T19:00:00+00:00",
-      "title": "White House - The President delivers Remarks",
       "url": "https://rollcall.com/factbase/trump/calendar/"
     },
     {

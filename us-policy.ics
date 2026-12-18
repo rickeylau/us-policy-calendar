@@ -7,31 +7,6 @@ X-WR-TIMEZONE:America/New_York
 X-WR-CALDESC:Public schedule and policy dates. Not real-time alerts. Verify
   all legal deadlines.
 BEGIN:VEVENT
-UID:fr-publication-2026-22385@us-policy-calendar
-DTSTAMP:20261115T112045Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:Policy Published - Adjusting Imports of Robotics\, Industrial Machi
- nery\, and Their Parts and Components Into the United States
-DESCRIPTION:Federal Register publication date\, not the time of the origina
- l announcement or legal effective date.
-URL:https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusti
- ng-imports-of-robotics-industrial-machinery-and-their-parts-and-components
- -into-the-united
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule-8b3d15f6af72c3dfe45dfe74ea887cde@us-policy-calendar
-DTSTAMP:20261115T111320Z
-DTSTART:20261102T190000Z
-DTEND:20261102T190500Z
-SUMMARY:White House - The President delivers Remarks
-DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
- y be added after the event. Market relevance is keyword-filtered.
-URL:https://rollcall.com/factbase/trump/calendar/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:schedule-f9821edd511d5f48f5ec333ada44adaa@us-policy-calendar
 DTSTAMP:20261115T111320Z
 DTSTART:20261103T130700Z
