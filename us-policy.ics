@@ -7,40 +7,6 @@ X-WR-TIMEZONE:America/New_York
 X-WR-CALDESC:Public schedule and policy dates. Not real-time alerts. Verify
   all legal deadlines.
 BEGIN:VEVENT
-UID:schedule-f9821edd511d5f48f5ec333ada44adaa@us-policy-calendar
-DTSTAMP:20261115T111320Z
-DTSTART:20261103T130700Z
-DTEND:20261103T131200Z
-SUMMARY:White House - The President calls Fox News' Fox & Friends for a liv
- e interview
-DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
- y be added after the event. Market relevance is keyword-filtered.
-URL:https://rollcall.com/factbase/trump/calendar/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule-f1aa0fc285e504727b839d668b50dde2@us-policy-calendar
-DTSTAMP:20261115T111320Z
-DTSTART:20261103T160500Z
-DTEND:20261103T161000Z
-SUMMARY:White House - The President calls Dan Bongino for a live interview
-DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
- y be added after the event. Market relevance is keyword-filtered.
-URL:https://rollcall.com/factbase/trump/calendar/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule-82bbe635b4b9388500d58ce67c4dcc98@us-policy-calendar
-DTSTAMP:20261115T111320Z
-DTSTART:20261104T045800Z
-DTEND:20261104T050300Z
-SUMMARY:White House - The President calls Fox News for a live interview
-DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
- y be added after the event. Market relevance is keyword-filtered.
-URL:https://rollcall.com/factbase/trump/calendar/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:schedule-8c7f561fe8d3d2082329b67efd3fe02b@us-policy-calendar
 DTSTAMP:20261115T111320Z
 DTSTART:20261104T174500Z

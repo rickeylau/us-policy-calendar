@@ -100,14 +100,6 @@
     },
     {
       "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
-      "id": "schedule-82bbe635b4b9388500d58ce67c4dcc98",
-      "stamp": "20261115T111320Z",
-      "start": "2026-11-04T04:58:00+00:00",
-      "title": "White House - The President calls Fox News for a live interview",
-      "url": "https://rollcall.com/factbase/trump/calendar/"
-    },
-    {
-      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
       "id": "schedule-882314d8bd1847cb96fbe918819d7c47",
       "stamp": "20261115T111320Z",
       "start": "2026-11-08T13:00:00+00:00",
@@ -184,22 +176,6 @@
       "stamp": "20261214T055104Z",
       "start": "2026-12-15T21:00:00+00:00",
       "title": "White House - The President hosts a Press Conference",
-      "url": "https://rollcall.com/factbase/trump/calendar/"
-    },
-    {
-      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
-      "id": "schedule-f1aa0fc285e504727b839d668b50dde2",
-      "stamp": "20261115T111320Z",
-      "start": "2026-11-03T16:05:00+00:00",
-      "title": "White House - The President calls Dan Bongino for a live interview",
-      "url": "https://rollcall.com/factbase/trump/calendar/"
-    },
-    {
-      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
-      "id": "schedule-f9821edd511d5f48f5ec333ada44adaa",
-      "stamp": "20261115T111320Z",
-      "start": "2026-11-03T13:07:00+00:00",
-      "title": "White House - The President calls Fox News' Fox & Friends for a live interview",
       "url": "https://rollcall.com/factbase/trump/calendar/"
     }
   ]
