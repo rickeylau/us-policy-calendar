@@ -140,14 +140,6 @@
     },
     {
       "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
-      "id": "schedule-c340a981626e65e4165ae7167679c7d8",
-      "stamp": "20261115T111320Z",
-      "start": "2026-11-06T23:00:00+00:00",
-      "title": "White House - The President delivers Remarks",
-      "url": "https://rollcall.com/factbase/trump/calendar/"
-    },
-    {
-      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
       "id": "schedule-d384147c34761dddcf2e996a649293b8",
       "stamp": "20261217T202105Z",
       "start": "2026-12-17T19:35:00+00:00",
