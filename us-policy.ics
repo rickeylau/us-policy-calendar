@@ -256,6 +256,20 @@ URL:https://rollcall.com/factbase/trump/calendar/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fr-publication-2026-26229@us-policy-calendar
+DTSTAMP:20261224T174036Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Policy Published - Determination Regarding Price-Based Beef Safegua
+ rd Under the U.S.-Australia Free Trade Agreement
+DESCRIPTION:Federal Register publication date\, not the time of the origina
+ l announcement or legal effective date.
+URL:https://www.federalregister.gov/documents/2026/12/28/2026-26229/determi
+ nation-regarding-price-based-beef-safeguard-under-the-us-australia-free-tr
+ ade-agreement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:china-shipbuilding-301-deadline@us-policy-calendar
 DTSTAMP:20261115T000000Z
 DTSTART:20270110T045900Z
