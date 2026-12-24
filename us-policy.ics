@@ -7,18 +7,6 @@ X-WR-TIMEZONE:America/New_York
 X-WR-CALDESC:Public schedule and policy dates. Not real-time alerts. Verify
   all legal deadlines.
 BEGIN:VEVENT
-UID:schedule-882314d8bd1847cb96fbe918819d7c47@us-policy-calendar
-DTSTAMP:20261115T111320Z
-DTSTART:20261108T130000Z
-DTEND:20261108T130500Z
-SUMMARY:White House - The President conducts a phone interview with Jim Sci
- utto of CNN [Note: Time is approximate]
-DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
- y be added after the event. Market relevance is keyword-filtered.
-URL:https://rollcall.com/factbase/trump/calendar/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:schedule-9eeb2201693b6fec811690016a678fa8@us-policy-calendar
 DTSTAMP:20261115T111320Z
 DTSTART:20261109T214100Z
