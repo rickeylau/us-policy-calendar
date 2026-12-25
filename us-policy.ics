@@ -7,18 +7,6 @@ X-WR-TIMEZONE:America/New_York
 X-WR-CALDESC:Public schedule and policy dates. Not real-time alerts. Verify
   all legal deadlines.
 BEGIN:VEVENT
-UID:schedule-9eeb2201693b6fec811690016a678fa8@us-policy-calendar
-DTSTAMP:20261115T111320Z
-DTSTART:20261109T214100Z
-DTEND:20261109T214600Z
-SUMMARY:White House - The President calls an unscheduled press conference a
- t the White House
-DESCRIPTION:Public schedule via Roll Call / Factba.se. Time can change\; ma
- y be added after the event. Market relevance is keyword-filtered.
-URL:https://rollcall.com/factbase/trump/calendar/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fr-publication-2026-22867@us-policy-calendar
 DTSTAMP:20261115T112045Z
 DTSTART;VALUE=DATE:20261110

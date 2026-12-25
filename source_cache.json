@@ -108,14 +108,6 @@
     },
     {
       "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
-      "id": "schedule-9eeb2201693b6fec811690016a678fa8",
-      "stamp": "20261115T111320Z",
-      "start": "2026-11-09T21:41:00+00:00",
-      "title": "White House - The President calls an unscheduled press conference at the White House",
-      "url": "https://rollcall.com/factbase/trump/calendar/"
-    },
-    {
-      "description": "Public schedule via Roll Call / Factba.se. Time can change; may be added after the event. Market relevance is keyword-filtered.",
       "id": "schedule-ada91d5890d2b9b2b82b48faba61e2b4",
       "stamp": "20261126T233105Z",
       "start": "2026-11-26T22:17:00+00:00",
