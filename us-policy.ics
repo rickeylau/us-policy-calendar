@@ -7,36 +7,6 @@ X-WR-TIMEZONE:America/New_York
 X-WR-CALDESC:Public schedule and policy dates. Not real-time alerts. Verify
   all legal deadlines.
 BEGIN:VEVENT
-UID:fr-publication-2026-22867@us-policy-calendar
-DTSTAMP:20261115T112045Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Policy Published - Notice of Modification of Section 301 Action: Ch
- ina's Targeting of the Maritime\, Logistics\, and Shipbuilding Sectors for
-  Dominance
-DESCRIPTION:Federal Register publication date\, not the time of the origina
- l announcement or legal effective date.
-URL:https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-
- of-modification-of-section-301-action-chinas-targeting-of-the-maritime-log
- istics-and
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fr-publication-2026-22868@us-policy-calendar
-DTSTAMP:20261115T112045Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:Policy Published - Notice of Determination To Extend Section 301 In
- vestigation of Vietnam's Acts\, Policies\, and Practices Related to Intell
- ectual Property Protection and Enforcement
-DESCRIPTION:Federal Register publication date\, not the time of the origina
- l announcement or legal effective date.
-URL:https://www.federalregister.gov/documents/2026/11/10/2026-22868/notice-
- of-determination-to-extend-section-301-investigation-of-vietnams-acts-poli
- cies-and-practices
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:schedule-b68a07e6a4f05d72d72ea80db7e17566@us-policy-calendar
 DTSTAMP:20261115T111320Z
 DTSTART:20261111T163000Z
